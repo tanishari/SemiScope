@@ -1,0 +1,19 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.slxc
+slprj/
+
+# Build artifacts
+build/
+*.elf
+*.hex
+*.o
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+secrets.h
